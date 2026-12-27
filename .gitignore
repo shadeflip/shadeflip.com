@@ -1,0 +1,12 @@
+# Operating system
+.DS_Store
+
+# Node
+node_modules/
+
+# Wrangler
+.wrangler/
+
+# Keys and credentials
+.env
+.env.*
