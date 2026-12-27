@@ -4,9 +4,20 @@ The website of [Shadeflip](https://github.com/shadeflip/shadeflip), a dark mode
 and light mode extension for Chrome and Firefox. Report problems with the
 extension in [its own repository](https://github.com/shadeflip/shadeflip/issues).
 
-The site is the static files in `site/`. English pages are at the top level and
-translations are in a folder per language, with the same file names. A change to
-an English page usually needs the same change in the translations.
+## Files
+
+| Path | What it holds |
+|---|---|
+| `*.html` | The English pages |
+| `es/`, `pt-br/`, `de/`, `fr/`, `ja/` | The translated pages, with the same file names |
+| `css/` | Styles: `base.css` for all pages, `home.css` for the home page, `pages.css` for the others, `style.css` for Classic |
+| `js/` | Scripts, and three.js in `js/lib/` |
+| `img/` | Images. `img/og/` has the link previews, `img/press/` the press kit |
+| `fonts/`, `audio/` | Fonts and their licences, and the sound of the film |
+| `_redirects` | Language folders and old addresses |
+| `.assetsignore` | Files that Cloudflare doesn't publish |
+
+A change to an English page usually needs the same change in the translations.
 
 When you change a page's text, update its `dateModified` and its `lastmod` in
 `sitemap.xml`.
@@ -19,7 +30,7 @@ pnpm dlx wrangler dev
 
 ## Deploy
 
-Cloudflare deploys `site/` when a change reaches `main`, using
+Cloudflare deploys the site when a change reaches `main`, using
 `wrangler.jsonc`. The IndexNow workflow then tells search engines which pages
 changed.
 

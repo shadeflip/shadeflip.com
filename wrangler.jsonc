@@ -1,6 +1,7 @@
-// Cloudflare hosting for shadeflip.com. The site is the plain files in site/.
+// Cloudflare hosting for shadeflip.com. The site is the plain files in this
+// folder. .assetsignore lists the files that are not part of it.
 // "none" keeps every address as it is on disk (page.html stays page.html);
-// site/_redirects then maps / and the language folders to their index.html.
+// _redirects then maps / and the language folders to their index.html.
 {
   "name": "shadeflip",
   "compatibility_date": "2026-12-01",
@@ -16,7 +17,7 @@
   // Cloudflare's preview builds for pull request branches need this block. It can be empty.
   "previews": {},
   "assets": {
-    "directory": "./site",
+    "directory": "./",
     "html_handling": "none",
     "not_found_handling": "404-page"
   }
