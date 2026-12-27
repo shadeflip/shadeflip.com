@@ -1,0 +1,131 @@
+metaTitle: Shadeflip - Modo oscuro y modo claro para Firefox y Chrome
+description: Extensión gratuita de modo oscuro y modo claro para Chrome y Firefox. Pon cada sitio en oscuro, claro o desactivado con un clic. Usa primero el tema del propio sitio.
+updated: 2026-12-27
+scenes: Escenas
+hero:
+  title: Cambia entre claro <br>y oscuro desde <br>el teclado
+  text: Shadeflip es una extensión gratuita para Chrome y Firefox. Pulsa <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> y el sitio en el que estás cambia. O haz clic en su botón y elige Claro, Oscuro o Desactivado. Los demás sitios se quedan como están.
+hunt:
+  title: ¿Dónde está el botón del modo oscuro?
+  text:
+  - Muchos sitios ya tienen uno, y todos lo ponen en un lugar distinto.
+keys:
+  title: Mejor un solo atajo
+  text:
+  - No hace falta saber dónde está el botón. Pulsa <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> y el sitio cambia.
+  - Pulsa otra vez para desactivarla y el sitio recupera sus colores.
+  mouse: Pruébalo aquí. Haz clic en las teclas del círculo o pulsa <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> en esta página. También puedes <a href="/es/shortcut.html">elegir otras teclas</a>.
+  finger: Toca las teclas del círculo para probarlo. El atajo es para ordenadores.
+sites:
+  title: Cambia un sitio, no todo el ordenador
+  text:
+  - Tu ordenador está en modo oscuro, así que tus sitios también. Entonces el sol da en la pantalla, o un sitio se ve mal en oscuro.
+  - Pon ese sitio en claro. Los demás siguen en oscuro y el ajuste de tu sistema no cambia. Haz clic en un sitio para probarlo.
+photos:
+  title: Primero, el tema oscuro del propio sitio
+  text:
+  - Dark Reader cambia los colores de la página con su propio motor. Esta extensión activa el tema oscuro que el sitio ya tiene.
+  - Si el sitio no tiene ninguno, la extensión invierte los colores y deja las fotos y los vídeos como están. Algunos colores de marca pueden verse un poco distintos.
+  - La descarga ocupa unos 160 KB. La de Dark Reader, unos 830 KB. <a href="/es/dark-reader-alternative.html">Compara las dos</a>.
+  tags:
+  - Tiene su propio tema oscuro
+  - No tiene tema oscuro
+button:
+  title: Claro, oscuro o desactivado
+  text:
+  - Haz clic en el botón de la barra de herramientas y se abre un menú. Arrastra la luna sobre el sol, o elige Claro, Oscuro o Desactivado. El icono del botón muestra en qué modo está el sitio.
+  light: El sitio está en claro
+  dark: El sitio está en oscuro
+  'off': El sitio conserva sus colores
+privacy:
+  title: Sin rastreo
+  text:
+  - No necesitas una cuenta. La extensión no recoge nada sobre ti y nunca se conecta a ningún servidor ni dominio web.
+  - La lista de sitios que ajustas se queda en tu navegador, y nunca se guarda nada de una ventana privada.
+  - Todo el código es abierto, así que puedes entrar en nuestro <a href="https://github.com/shadeflip/shadeflip" rel="noopener noreferrer">GitHub</a> y comprobarlo tú mismo.
+how:
+  title: Cómo funciona
+  steps:
+  - El botón de Shadeflip está en la barra de herramientas del navegador. Haz clic en él para abrir el menú y elige claro, oscuro o desactivado para el sitio en el que estás.
+  - Para no abrir el menú, pulsa <span class="alt-key"><kbd>Alt/Opt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></span>. Eso pasa el sitio por claro, oscuro y desactivado. El icono del botón muestra cuál tiene el sitio.
+  - Si el sitio tiene su propio tema oscuro o claro, Shadeflip cambia a ese tema. Solo cambia los colores por su cuenta cuando el sitio no tiene tema propio.
+  - Antes de cambiar nada, la extensión revisa la página. Si has pedido oscuro y el sitio ya es oscuro, deja la página como está.
+  - Si quieres oscuro en la mayoría de los sitios, pon el ajuste global en Oscuro en la página de ajustes. Luego pon en claro los pocos sitios que se ven mejor así.
+  darkenTitle: Cómo oscurece una página
+  darkenText:
+  - Muchos sitios ya tienen un tema oscuro y un tema claro. En esos, Shadeflip cambia el sitio al tema que has pedido, así que la página se ve como la hicieron sus diseñadores.
+  - 'En un sitio con un solo aspecto, Shadeflip invierte los colores de la página y luego invierte las fotos y el vídeo una segunda vez, lo que los devuelve a sus colores reales. Es rápido y funciona en casi cualquier sitio. A cambio, algunos colores, como el azul o el naranja de una marca, pueden salir un poco distintos. Puedes elegir cómo de oscuras quedan estas páginas: Negro, Tenue o Suave.'
+  - Si usas el interruptor de claro u oscuro del propio sitio, Shadeflip pone ese sitio en desactivado y no lo toca.
+questions:
+  title: Preguntas
+  items:
+  - q: ¿Puedo usar el modo oscuro solo en algunos sitios web?
+    a: Sí. Pon en oscuro los sitios que quieras. Los demás conservan sus colores habituales.
+  - q: ¿Cómo quito el modo oscuro en un solo sitio?
+    a: Abre el sitio, haz clic en el botón de Shadeflip y elige Desactivado. También funciona si tu ajuste global es Oscuro.
+  - q: ¿Puede poner en claro un sitio oscuro?
+    a: Sí. La extensión usa el tema claro del sitio, o invierte la página si no lo tiene.
+  - q: ¿Funciona en Edge, Brave y otros navegadores?
+    a: Sí. Para Chrome, Edge, Brave y otros navegadores Chromium, descárgala de Chrome Web Store. Para Firefox, de Firefox Add-ons.
+  - q: ¿En qué se diferencia de Dark Reader?
+    a: Dark Reader oscurece los sitios con su propio motor de color y te da muchos controles. Shadeflip usa el tema del propio sitio cuando existe, y lo ajustas sitio por sitio. <a href="/es/dark-reader-alternative.html">Ver la comparación completa</a>.
+  - q: ¿Es una extensión de modo noche?
+    a: Sí. Modo noche y modo oscuro son dos nombres para una página oscura con texto claro, y Shadeflip te da eso en los sitios que elijas. No atenúa la pantalla ni vuelve los colores más cálidos por la noche. De eso se encarga la luz nocturna de tu sistema.
+  - q: ¿Es gratis?
+    a: Sí. El código es abierto bajo la licencia BSD de 3 cláusulas. No hay anuncios ni versión de pago.
+get:
+  title: Consigue <span class="word">Shadeflip</span>
+  text:
+  - Es gratis y de código abierto.
+film:
+  watch: Ver el vídeo
+  watchLabel: Ver el vídeo, 36 segundos
+  volume: Volumen
+  unmute: Activar sonido
+  pause: Pausa
+  close: Cerrar el vídeo
+  back: Retroceder 5 segundos
+  ahead: Avanzar 5 segundos
+  position: Posición del vídeo
+words:
+  light: Claro
+  dark: Oscuro
+  count: '{n} de {m} sitios están en oscuro.'
+  mute: Silenciar
+  unmute: Activar sonido
+  play: Reproducir
+  pause: Pausa
+  where:
+  - Icono en la cabecera
+  - Ajustes, Apariencia
+  - Desplegable del menú
+  - Iconos al pie
+  - Detrás de tu foto
+  - Botón en el lateral
+  - Sin botón
+  clicks:
+  - 1 clic
+  - 4 clics
+  - 2 clics
+  - bajar, 1 clic
+  - 3 clics
+  - 2 clics
+  - sin opción
+  caps:
+  - ¿Modo oscuro o modo claro?
+  - Muchos sitios tienen los dos
+  - Pero tienes que buscar el botón
+  - Cambia un sitio. Los demás siguen igual
+  - Claro, oscuro o desactivado
+  - Cámbialo desde el teclado
+  - Tus fotos conservan sus colores
+  - Shadeflip|Modo oscuro y modo claro gratis para Chrome y Firefox
+  tell:
+  - La luna de la cabecera. 1 clic.
+  - Ajustes, luego Apariencia, luego Oscuro. 4 clics.
+  - Una lista de temas en el menú. 2 clics.
+  - Baja hasta el pie de página. 1 clic.
+  - Haz clic en tu foto y luego en Apariencia. 3 clics.
+  - Un botón en el lateral. 2 clics.
+  - Este no tiene ningún botón.
+  start: Inicio

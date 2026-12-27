@@ -1,0 +1,22 @@
+---
+import type { Ui } from '../lib/content';
+import { CLASSIC, FOOTER, path, type Language } from '../lib/site';
+import LanguageMenu from './LanguageMenu.astro';
+import StoreLinks from './StoreLinks.astro';
+
+interface Props { language: Language; ui: Ui; page?: string }
+const { language, ui, page } = Astro.props;
+const classicHome = page === CLASSIC.page;
+---
+<header class:list={['top', { home: classicHome }]}>
+  <div class="view" role="group" aria-label={ui.header.version}><a href={classicHome ? path(language) : '#'}>{ui.header.modern}</a><a href="#">{ui.header.classic}</a></div>
+  <LanguageMenu {language} {ui} {page} />
+  <a href={path(language)} class="brand"><img src="/favicon.png" alt="" width="24" height="24"><span class="word">Shadeflip</span></a>
+  <StoreLinks {ui} />
+  <nav>
+    <ol>
+      {FOOTER.main.map(p => <li><a href={path(language, p)} aria-current={p === page ? 'page' : undefined}>{ui.pages[p as keyof Ui['pages']]}</a></li>)}
+    </ol>
+  </nav>
+  <a class="dl" href="#get">{ui.header.download}</a>
+</header>

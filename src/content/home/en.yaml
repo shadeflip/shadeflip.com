@@ -1,0 +1,131 @@
+metaTitle: Shadeflip - Dark Mode & Light Mode for Firefox and Chrome
+description: Free dark mode and light mode extension for Chrome and Firefox. Set any website to dark, light or off. Uses the site's own dark theme first.
+updated: 2026-12-27
+scenes: Scenes
+hero:
+  title: Flip light or <br>dark mode from <br>your keyboard
+  text: Shadeflip is a free browser extension for Chrome and Firefox. Press <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> and the site you're on flips. Or click its button and pick Light, Dark or Off. Your other sites stay as they are.
+hunt:
+  title: Where is the dark mode switch?
+  text:
+  - A lot of sites have one now, and they all put it somewhere else.
+keys:
+  title: One shortcut instead
+  text:
+  - You don't have to know where the switch is. Press <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> and the site flips.
+  - Press again for Off, and the site has its own colors back.
+  mouse: Try it here. Click the keys in the circle, or press <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> on this page. You can <a href="/shortcut.html">pick other keys</a> too.
+  finger: Tap the keys in the circle to try it. The shortcut is for computers.
+sites:
+  title: Flip one site, not your computer
+  text:
+  - Your computer is set to dark, so your sites are dark too. Then the sun hits the screen, or one site looks bad in dark.
+  - Flip that site to light. The rest stay dark, and your system setting stays as it is. Click a site to try it.
+photos:
+  title: The site's own dark theme comes first
+  text:
+  - Dark Reader recolors a page with its own engine. This extension turns on the dark theme the site already has.
+  - If the site has none, the extension inverts the colors and leaves photos and videos as they are. Some brand colors can look a bit different.
+  - It is about 160 KB to download. Dark Reader is about 830 KB. <a href="/dark-reader-alternative.html">Compare the two</a>.
+  tags:
+  - Has its own dark theme
+  - Has no dark theme
+button:
+  title: Light, dark or off
+  text:
+  - Click the button in your toolbar and a menu opens. Drag the moon over the sun, or pick Light, Dark or Off. The button's icon shows which mode the site is in.
+  light: The site is light
+  dark: The site is dark
+  'off': The site keeps its own colors
+privacy:
+  title: No tracking
+  text:
+  - You don't need an account. The extension does not collect anything about you and never contacts any server or web domain.
+  - The list of sites you set stays in your browser, and nothing is ever saved from a private window.
+  - The entire code base is open source, so you can visit our <a href="https://github.com/shadeflip/shadeflip" rel="noopener noreferrer">GitHub</a> and verify it yourself.
+how:
+  title: How it works
+  steps:
+  - The Shadeflip button is in your browser toolbar. Click it to open the menu, and pick light, dark or off for the site you're on.
+  - To skip the menu, press <span class="alt-key"><kbd>Alt/Opt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></span>. That steps the site through light, dark and off. The button's icon shows which one the site is set to.
+  - If the site has its own dark or light theme, Shadeflip switches to that theme. It changes the colors itself only when the site has no theme of its own.
+  - Before it changes anything, the extension checks the page. If you asked for dark and the site is already dark, it leaves the page as it is.
+  - If you want dark on most sites, set the global setting to Dark on the settings page. Then set the few sites that look better light.
+  darkenTitle: How it darkens a page
+  darkenText:
+  - Many sites already have a dark theme and a light theme. On those, Shadeflip switches the site to the theme you asked for, so the page looks the way its designers made it.
+  - 'On a site with only one look, Shadeflip inverts the page''s colors and then inverts photos and video a second time, which puts them back to their real colors. This is fast and works on almost any site. The trade-off is that some colors, such as a brand''s blue or orange, can come out slightly different. You can pick how dark these pages get: Black, Dim or Soft.'
+  - If you use a site's own light or dark switch, Shadeflip sets that site to off and leaves it alone.
+questions:
+  title: Questions
+  items:
+  - q: Can I use dark mode on only some websites?
+    a: Yes. Set the sites you want to dark. Your other sites keep their usual colors.
+  - q: How do I turn off dark mode for one site?
+    a: Open the site, click the Shadeflip button and pick Off. That also works if Dark is your global setting.
+  - q: Can it make a dark website light?
+    a: Yes. The extension uses the site's light theme, or inverts the page if there isn't one.
+  - q: Does it work in Edge, Brave and other browsers?
+    a: Yes. For Chrome, Edge, Brave and other Chromium browsers, get it from the Chrome Web Store. For Firefox, get it from Firefox Add-ons.
+  - q: How is it different from Dark Reader?
+    a: Dark Reader darkens sites with its own color engine and gives you a lot of controls. Shadeflip uses the site's own theme when there is one, and you set it site by site. <a href="/dark-reader-alternative.html">See the full comparison</a>.
+  - q: Is this a night mode extension?
+    a: Yes. Night mode and dark mode are two names for a dark page with light text, and Shadeflip gives you that on the sites you choose. It doesn't dim the screen or make colors warmer in the evening. Your system's night light setting does that.
+  - q: Is it free?
+    a: Yes. The code is open source under the BSD 3-Clause License. There are no ads and no paid version.
+get:
+  title: Get <span class="word">Shadeflip</span>
+  text:
+  - It's free and open source.
+film:
+  watch: Watch film
+  watchLabel: Watch film, 36 seconds
+  volume: Volume
+  unmute: Unmute
+  pause: Pause
+  close: Close the film
+  back: Back 5 seconds
+  ahead: Forward 5 seconds
+  position: Film position
+words:
+  light: Light
+  dark: Dark
+  count: '{n} of {m} sites are dark.'
+  mute: Mute
+  unmute: Unmute
+  play: Play
+  pause: Pause
+  where:
+  - Icon in the header
+  - Settings, Appearance
+  - Dropdown in the menu
+  - Icons in the footer
+  - Behind your picture
+  - Button on the side
+  - No switch
+  clicks:
+  - 1 click
+  - 4 clicks
+  - 2 clicks
+  - scroll, 1 click
+  - 3 clicks
+  - 2 clicks
+  - 0 choices
+  caps:
+  - Dark mode or light mode?
+  - A lot of sites have both
+  - But you have to go find the switch
+  - Flip one site. The rest stay as they are
+  - Light, dark or off
+  - Flip it from your keyboard
+  - Your photos keep their colors
+  - Shadeflip|Free dark mode and light mode for Chrome and Firefox
+  tell:
+  - The moon in the header. 1 click.
+  - Settings, then Appearance, then Dark. 4 clicks.
+  - A Theme list in the menu. 2 clicks.
+  - Scroll down to the footer. 1 click.
+  - Click your picture, then Appearance. 3 clicks.
+  - A button on the side. 2 clicks.
+  - This one has no switch at all.
+  start: Start

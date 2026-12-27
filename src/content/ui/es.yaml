@@ -1,0 +1,43 @@
+ogLocale: es_ES
+ogImageAlt: Shadeflip. Cambia entre claro y oscuro desde el teclado con Alt u Opción + Mayús + D. Un arco sobre el mar con sitios web de ejemplo delante, la mitad izquierda de día y en modo claro, la mitad derecha de noche y en modo oscuro.
+stores:
+  chrome: https://chromewebstore.google.com/detail/shadeflip/nbdfmpknchaboakjefemnlkfffjohkjk?hl=es
+  chromeAlt: Disponible en Chrome Web Store
+  firefox: https://addons.mozilla.org/firefox/addon/shadeflip/
+  firefoxAlt: Consigue el complemento para Firefox
+header:
+  version: Versión de esta página
+  modern: Moderna
+  classic: Clásica
+  language: 'Idioma:'
+  download: Descargar
+  nav: Main
+pages:
+  home: Inicio
+  how-it-works: Cómo funciona
+  shortcut: Atajo
+  privacy: Privacidad
+  support: Ayuda
+  changelog: Cambios
+  press: Prensa
+  translate: Traducir
+  dark-reader-alternative: Shadeflip y Dark Reader
+  light-mode: Modo claro
+  dark-mode-chrome-firefox: Modo oscuro en Chrome y Firefox
+  dark-mode-for-one-website: Modo oscuro en un solo sitio
+  why-is-this-website-dark: ¿Por qué este sitio está oscuro?
+  is-dark-mode-extension-safe: ¿Es segura una extensión?
+  accessibility: Accesibilidad
+footer:
+  download: Descargar la extensión
+  project: Proyecto
+  guides: Guías
+  source: Código
+  credit: Un proyecto de <a href="https://x.com/theadriannoel" rel="nofollow noopener noreferrer">@theadriannoel</a>. © 2026 <a href="https://nxa.me" rel="noopener noreferrer">Adrian Noel</a>. Código abierto bajo la <a href="https://github.com/shadeflip/shadeflip/blob/main/LICENSE" rel="noopener noreferrer">licencia BSD de 3 cláusulas</a>.
+  version: Extensión {version}, actualizada el {date}
+related: Páginas relacionadas
+switch:
+  label: Ajuste de esta página
+  light: Claro
+  dark: Oscuro
+  'off': Desactivado

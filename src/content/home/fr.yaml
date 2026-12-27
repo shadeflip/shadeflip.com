@@ -1,0 +1,131 @@
+metaTitle: Shadeflip - Mode sombre et mode clair pour Firefox et Chrome
+description: Extension gratuite de mode sombre et de mode clair pour Chrome et Firefox. Réglez chaque site sur sombre, clair ou désactivé en un clic. Utilise d'abord le thème du site.
+updated: 2026-12-27
+scenes: Scènes
+hero:
+  title: Passez du clair <br>au sombre depuis <br>le clavier
+  text: Shadeflip est une extension gratuite pour Chrome et Firefox. Appuyez sur <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd>, et le site où vous êtes change. Ou cliquez sur son bouton et choisissez Clair, Sombre ou Désactivé. Vos autres sites restent tels quels.
+hunt:
+  title: Où est le bouton du mode sombre ?
+  text:
+  - Beaucoup de sites en ont un maintenant, et ils le mettent tous ailleurs.
+keys:
+  title: Un seul raccourci à la place
+  text:
+  - Pas besoin de savoir où est le bouton. Appuyez sur <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd>, et le site change.
+  - Appuyez encore pour désactiver, et le site retrouve ses couleurs.
+  mouse: Essayez ici. Cliquez sur les touches dans le cercle, ou appuyez sur <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> sur cette page. Vous pouvez aussi <a href="/fr/shortcut.html">choisir d'autres touches</a>.
+  finger: Touchez les touches dans le cercle pour essayer. Le raccourci est pour les ordinateurs.
+sites:
+  title: Changez un site, pas tout l'ordinateur
+  text:
+  - Votre ordinateur est en mode sombre, donc vos sites aussi. Puis le soleil tape sur l'écran, ou un site s'affiche mal en sombre.
+  - Passez ce site en clair. Les autres restent sombres, et le réglage de votre système ne change pas. Cliquez sur un site pour essayer.
+photos:
+  title: Le thème sombre du site passe en premier
+  text:
+  - Dark Reader recolore la page avec son propre moteur. Cette extension active le thème sombre que le site a déjà.
+  - S'il n'en a pas, l'extension inverse les couleurs et laisse les photos et les vidéos telles quelles. Certaines couleurs de marque peuvent changer légèrement.
+  - Le téléchargement fait environ 160 Ko. Celui de Dark Reader, environ 830 Ko. <a href="/fr/dark-reader-alternative.html">Comparer les deux</a>.
+  tags:
+  - A son propre thème sombre
+  - N'a pas de thème sombre
+button:
+  title: Clair, sombre ou désactivé
+  text:
+  - Cliquez sur le bouton de la barre d'outils et un menu s'ouvre. Faites glisser la lune sur le soleil, ou choisissez Clair, Sombre ou Désactivé. L'icône du bouton montre dans quel mode est le site.
+  light: Le site est clair
+  dark: Le site est sombre
+  'off': Le site garde ses couleurs
+privacy:
+  title: Aucun pistage
+  text:
+  - Vous n'avez pas besoin de compte. L'extension ne collecte rien sur vous et ne contacte jamais aucun serveur ni domaine web.
+  - La liste des sites que vous réglez reste dans votre navigateur, et rien n'est jamais enregistré depuis une fenêtre privée.
+  - Tout le code est open source, vous pouvez donc aller sur notre <a href="https://github.com/shadeflip/shadeflip" rel="noopener noreferrer">GitHub</a> et vérifier vous-même.
+how:
+  title: Fonctionnement
+  steps:
+  - Le bouton Shadeflip se trouve dans la barre d'outils du navigateur. Cliquez dessus pour ouvrir le menu et choisissez clair, sombre ou désactivé pour le site où vous êtes.
+  - Pour vous passer du menu, appuyez sur <span class="alt-key"><kbd>Alt/Opt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></span>. Le site passe alors par clair, sombre et désactivé. L'icône du bouton indique le réglage du site.
+  - Si le site a son propre thème sombre ou clair, Shadeflip passe à ce thème. L'extension ne change elle-même les couleurs que si le site n'a pas de thème à lui.
+  - Avant de changer quoi que ce soit, l'extension examine la page. Si vous avez demandé sombre et que le site est déjà sombre, elle laisse la page telle quelle.
+  - Si vous voulez du sombre sur la plupart des sites, mettez le réglage global sur Sombre dans la page des paramètres. Mettez ensuite en clair les quelques sites qui rendent mieux ainsi.
+  darkenTitle: Comment elle assombrit une page
+  darkenText:
+  - Beaucoup de sites ont déjà un thème sombre et un thème clair. Sur ceux-là, Shadeflip passe le site au thème demandé, et la page a l'aspect voulu par ses designers.
+  - 'Sur un site qui n''a qu''un seul aspect, Shadeflip inverse les couleurs de la page, puis inverse une seconde fois les photos et les vidéos, ce qui leur rend leurs vraies couleurs. C''est rapide et cela marche sur presque tous les sites. En contrepartie, certaines couleurs, comme le bleu ou l''orange d''une marque, peuvent ressortir un peu différentes. Vous pouvez choisir à quel point ces pages s''assombrissent : Noir, Tamisé ou Doux.'
+  - Si vous utilisez le sélecteur clair/sombre du site lui-même, Shadeflip règle ce site sur désactivé et n'y touche plus.
+questions:
+  title: Questions
+  items:
+  - q: Puis-je utiliser le mode sombre sur certains sites seulement ?
+    a: Oui. Mettez en sombre les sites que vous voulez. Les autres gardent leurs couleurs habituelles.
+  - q: Comment désactiver le mode sombre sur un seul site ?
+    a: Ouvrez le site, cliquez sur le bouton Shadeflip et choisissez Désactivé. Cela marche aussi si votre réglage global est Sombre.
+  - q: Peut-elle rendre clair un site sombre ?
+    a: Oui. L'extension utilise le thème clair du site, ou inverse la page s'il n'en a pas.
+  - q: Fonctionne-t-elle dans Edge, Brave et d'autres navigateurs ?
+    a: Oui. Pour Chrome, Edge, Brave et les autres navigateurs Chromium, installez-la depuis le Chrome Web Store. Pour Firefox, depuis Firefox Add-ons.
+  - q: Quelle est la différence avec Dark Reader ?
+    a: Dark Reader assombrit les sites avec son propre moteur de couleurs et propose beaucoup de réglages. Shadeflip utilise le thème du site quand il existe, et vous réglez site par site. <a href="/fr/dark-reader-alternative.html">Voir la comparaison complète</a>.
+  - q: Est-ce une extension de mode nuit ?
+    a: Oui. Mode nuit et mode sombre sont deux noms pour une page sombre avec du texte clair, et c'est ce que Shadeflip vous donne sur les sites que vous choisissez. L'extension ne baisse pas la luminosité de l'écran et ne réchauffe pas les couleurs le soir. C'est le rôle de l'éclairage nocturne de votre système.
+  - q: Est-ce gratuit ?
+    a: Oui. Le code est open source sous licence BSD à 3 clauses. Il n'y a ni publicité ni version payante.
+get:
+  title: Installez <span class="word">Shadeflip</span>
+  text:
+  - C'est gratuit et open source.
+film:
+  watch: Voir le film
+  watchLabel: Voir le film, 36 secondes
+  volume: Volume
+  unmute: Activer le son
+  pause: Pause
+  close: Fermer le film
+  back: Reculer de 5 secondes
+  ahead: Avancer de 5 secondes
+  position: Position dans le film
+words:
+  light: Clair
+  dark: Sombre
+  count: '{n} sites sur {m} sont en sombre.'
+  mute: Couper le son
+  unmute: Activer le son
+  play: Lecture
+  pause: Pause
+  where:
+  - Icône dans l'en-tête
+  - Réglages, Apparence
+  - Liste dans le menu
+  - Icônes en bas de page
+  - Derrière votre photo
+  - Bouton sur le côté
+  - Pas de bouton
+  clicks:
+  - 1 clic
+  - 4 clics
+  - 2 clics
+  - défiler, 1 clic
+  - 3 clics
+  - 2 clics
+  - aucun choix
+  caps:
+  - Mode sombre ou mode clair ?
+  - Beaucoup de sites ont les deux
+  - Mais il faut chercher le bouton
+  - Basculez un site. Les autres ne changent pas
+  - Clair, sombre ou désactivé
+  - Basculez depuis le clavier
+  - Vos photos gardent leurs couleurs
+  - Shadeflip|Mode sombre et mode clair gratuits pour Chrome et Firefox
+  tell:
+  - La lune dans l'en-tête. 1 clic.
+  - Réglages, puis Apparence, puis Sombre. 4 clics.
+  - Une liste de thèmes dans le menu. 2 clics.
+  - Descendez jusqu'au pied de page. 1 clic.
+  - Cliquez sur votre photo, puis sur Apparence. 3 clics.
+  - Un bouton sur le côté. 2 clics.
+  - Ici, il n'y a pas de bouton.
+  start: Début

@@ -1,0 +1,53 @@
+---
+import type { Ui } from '../lib/content';
+import { CLASSIC, FOOTER, RELEASE, REPO, path, type Language } from '../lib/site';
+import StoreLinks from './StoreLinks.astro';
+
+interface Props {
+  language: Language;
+  ui: Ui;
+  page?: string;
+  // The home page has its own download section
+  download?: boolean;
+}
+const { language, ui, page, download = true } = Astro.props;
+
+const link = (p: string) => ({ href: path(language, p), label: ui.pages[p as keyof Ui['pages']], current: p === page });
+const main = [{ href: path(language), label: ui.pages.home, current: page === 'home' || page === CLASSIC.page }, ...FOOTER.main.map(link)];
+const project = FOOTER.project.map(link);
+const guides = FOOTER.guides.map(link);
+
+const date = new Intl.DateTimeFormat(language.dates, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(RELEASE.date));
+const version = `<a href="${path(language, 'changelog')}#v${RELEASE.version}">v${RELEASE.version}</a>`;
+const release = ui.footer.version.replace('{version}', version).replace('{date}', date);
+---
+<footer>
+  {download && <div class="download" id="get">
+    <h2>{ui.footer.download}</h2>
+    <StoreLinks {ui} />
+  </div>}
+  <div class="cols">
+    <div>
+      <h2><span class="word">Shadeflip</span></h2>
+      <ul>
+        {main.map(l => <li><a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a></li>)}
+      </ul>
+    </div>
+    <div>
+      <h2>{ui.footer.project}</h2>
+      <ul>
+        {project.map(l => <li><a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a></li>)}
+        <li><a href={REPO} rel="noopener noreferrer">{ui.footer.source}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>{ui.footer.guides}</h2>
+      <ul>
+        {guides.map(l => <li><a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a></li>)}
+      </ul>
+    </div>
+  </div>
+  <p set:html={ui.footer.credit} />
+  <p class="ver" set:html={release} />
+  <p class="mark" aria-hidden="true"><span class="word">Shadeflip</span></p>
+</footer>

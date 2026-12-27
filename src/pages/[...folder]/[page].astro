@@ -1,0 +1,34 @@
+---
+import { render } from 'astro:content';
+import Head from '../../components/Head.astro';
+import Page from '../../layouts/Page.astro';
+import { getPage, getUi } from '../../lib/content';
+import { homeSchema, pageSchema, questionsIn } from '../../lib/schema';
+import { CLASSIC, LANGUAGES, PAGES, type Language } from '../../lib/site';
+
+export const getStaticPaths = () => LANGUAGES.flatMap(language =>
+  [...Object.keys(PAGES), CLASSIC.page].map(page => ({
+    params: { folder: language === LANGUAGES[0] ? undefined : language.folder, page },
+    props: { language },
+  })));
+
+const { language } = Astro.props as { language: Language };
+const page = Astro.params.page!;
+const ui = await getUi(language);
+const entry = await getPage(language, page);
+const { Content } = await render(entry);
+const html = entry.rendered?.html ?? '';
+
+const text = entry.data;
+const head = { language, ui, title: text.metaTitle, description: text.description };
+const classicHome = page === CLASSIC.page;
+---
+<Page {language} {ui} {page} related={classicHome ? CLASSIC.related : PAGES[page].related}>
+  <Fragment slot="head">
+    {classicHome
+      ? <Head {...head} alternates={false} type="website" schema={homeSchema(language, ui, text.updated, questionsIn(html, 3))} />
+      : <Head {...head} {page} type={PAGES[page].og ?? 'article'} schema={pageSchema(language, ui, page, text, html)} />}
+  </Fragment>
+  <h1>{text.title}</h1>
+  <Content />
+</Page>

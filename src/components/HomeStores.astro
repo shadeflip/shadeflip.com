@@ -1,0 +1,7 @@
+---
+import type { Ui } from '../lib/content';
+
+interface Props { ui: Ui }
+const { stores } = Astro.props.ui;
+---
+<p class="stores"><a href={stores.chrome}><img src="/chrome-web-store-dark.png" width="192" height="58" alt={stores.chromeAlt}></a><a href={stores.firefox}><img src="/firefox-addons.svg" width="166" height="58" alt={stores.firefoxAlt}></a></p>

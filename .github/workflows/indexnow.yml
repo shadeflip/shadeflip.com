@@ -1,0 +1,52 @@
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/content/pages/**"
+      - "src/content/home/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # Tells Bing (and the other IndexNow search engines) which pages changed,
+  # so they fetch them again without waiting for their next crawl. The key is
+  # public by design: public/<key>.txt proves the request comes from this site.
+  # Cloudflare deploys the site itself, from the same push to main.
+  indexnow:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    env:
+      INDEXNOW_KEY: a9c9987f6271cd598c6848b811eb2a05
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      # Cloudflare needs a minute or two to build and publish the push.
+      - name: Wait for Cloudflare to deploy
+        if: github.event_name == 'push'
+        run: sleep 180
+      - name: Submit changed pages
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            # A manual run submits every page in the sitemap.
+            urls=$(curl -sS https://shadeflip.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' || true)
+          else
+            # src/content/pages/de/privacy.md is /de/privacy.html and
+            # src/content/home/de.yaml is /de/. English has no folder.
+            urls=$(git diff --name-only --diff-filter=AM HEAD^ HEAD -- src/content/pages src/content/home \
+              | grep -v '/text\.md$' \
+              | sed -E -e 's#^src/content/pages/(.*)\.md$#/\1.html#' -e 's#^src/content/home/(.*)\.yaml$#/\1/#' \
+                -e 's#^/en/#/#' -e 's#^#https://shadeflip.com#' || true)
+          fi
+          if [ -z "$urls" ]; then echo "No pages changed, nothing to submit."; exit 0; fi
+          echo "$urls"
+          list=$(echo "$urls" | sed 's/.*/"&"/' | paste -sd, -)
+          # 200: received. 202: received, key check pending.
+          curl -sS -o /dev/null -w 'IndexNow answered %{http_code}\n' https://www.bing.com/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"shadeflip.com\",\"key\":\"$INDEXNOW_KEY\",\"keyLocation\":\"https://shadeflip.com/$INDEXNOW_KEY.txt\",\"urlList\":[$list]}"

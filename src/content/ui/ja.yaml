@@ -1,0 +1,43 @@
+ogLocale: ja_JP
+ogImageAlt: Shadeflip。Alt または Option + Shift + D で、ライトとダークをキーボードで切り替え。海の上のアーチとその前に並ぶサンプルサイト。左半分は昼でライトモード、右半分は夜でダークモード。
+stores:
+  chrome: https://chromewebstore.google.com/detail/shadeflip/nbdfmpknchaboakjefemnlkfffjohkjk?hl=ja
+  chromeAlt: Chrome ウェブストアで入手
+  firefox: https://addons.mozilla.org/firefox/addon/shadeflip/
+  firefoxAlt: Firefox 向けアドオンを入手
+header:
+  version: このページの表示
+  modern: モダン
+  classic: クラシック
+  language: '言語:'
+  download: ダウンロード
+  nav: Main
+pages:
+  home: ホーム
+  how-it-works: 仕組み
+  shortcut: ショートカット
+  privacy: プライバシー
+  support: ヘルプ
+  changelog: 更新履歴
+  press: プレスキット
+  translate: 翻訳
+  dark-reader-alternative: Shadeflip と Dark Reader
+  light-mode: ライトモード
+  dark-mode-chrome-firefox: Chrome と Firefox のダークモード
+  dark-mode-for-one-website: 1 つのサイトだけダークモード
+  why-is-this-website-dark: このサイトが暗い理由
+  is-dark-mode-extension-safe: 拡張機能は安全か
+  accessibility: アクセシビリティ
+footer:
+  download: 拡張機能をダウンロード
+  project: プロジェクト
+  guides: ガイド
+  source: ソースコード
+  credit: <a href="https://x.com/theadriannoel" rel="nofollow noopener noreferrer">@theadriannoel</a> のプロジェクト。© 2026 <a href="https://nxa.me" rel="noopener noreferrer">Adrian Noel</a>。<a href="https://github.com/shadeflip/shadeflip/blob/main/LICENSE" rel="noopener noreferrer">BSD 3 条項ライセンス</a>のオープンソースです。
+  version: 拡張機能 {version}、{date}更新
+related: 関連ページ
+switch:
+  label: このページの設定
+  light: ライト
+  dark: ダーク
+  'off': オフ

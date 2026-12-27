@@ -1,0 +1,43 @@
+ogLocale: en_US
+ogImageAlt: Shadeflip. Flip light or dark mode from your keyboard with Alt or Option + Shift + D. An arch over the sea with sample websites in front of it, the left half in daylight and light mode, the right half at night and in dark mode.
+stores:
+  chrome: https://chromewebstore.google.com/detail/shadeflip/nbdfmpknchaboakjefemnlkfffjohkjk
+  chromeAlt: Available in the Chrome Web Store
+  firefox: https://addons.mozilla.org/en-US/firefox/addon/shadeflip/
+  firefoxAlt: Get the add-on for Firefox
+header:
+  version: Version of this page
+  modern: Modern
+  classic: Classic
+  language: 'Language:'
+  download: Download
+  nav: Main
+pages:
+  home: Home
+  how-it-works: How it works
+  shortcut: Shortcut
+  privacy: Privacy
+  support: Support
+  changelog: Changelog
+  press: Press kit
+  translate: Translate
+  dark-reader-alternative: Shadeflip and Dark Reader
+  light-mode: Light mode
+  dark-mode-chrome-firefox: Dark mode in Chrome and Firefox
+  dark-mode-for-one-website: Dark mode for one website
+  why-is-this-website-dark: Why is this website dark?
+  is-dark-mode-extension-safe: Is an extension safe?
+  accessibility: Accessibility
+footer:
+  download: Download extension
+  project: Project
+  guides: Guides
+  source: Source
+  credit: A project by <a href="https://x.com/theadriannoel" rel="nofollow noopener noreferrer">@theadriannoel</a>. © 2026 <a href="https://nxa.me" rel="noopener noreferrer">Adrian Noel</a>. Open source under the <a href="https://github.com/shadeflip/shadeflip/blob/main/LICENSE" rel="noopener noreferrer">BSD 3-Clause License</a>.
+  version: Extension {version}, updated {date}
+related: Related pages
+switch:
+  label: Setting for this page
+  light: Light
+  dark: Dark
+  'off': 'Off'

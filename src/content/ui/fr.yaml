@@ -1,0 +1,43 @@
+ogLocale: fr_FR
+ogImageAlt: Shadeflip. Passez du clair au sombre depuis le clavier avec Alt ou Option + Maj + D. Une arche au-dessus de la mer avec des sites d'exemple devant, la moitié gauche de jour et en mode clair, la moitié droite de nuit et en mode sombre.
+stores:
+  chrome: https://chromewebstore.google.com/detail/shadeflip/nbdfmpknchaboakjefemnlkfffjohkjk?hl=fr
+  chromeAlt: Disponible sur le Chrome Web Store
+  firefox: https://addons.mozilla.org/firefox/addon/shadeflip/
+  firefoxAlt: Obtenir le module pour Firefox
+header:
+  version: Version de cette page
+  modern: Moderne
+  classic: Classique
+  language: 'Langue :'
+  download: Télécharger
+  nav: Main
+pages:
+  home: Accueil
+  how-it-works: Fonctionnement
+  shortcut: Raccourci
+  privacy: Confidentialité
+  support: Aide
+  changelog: Nouveautés
+  press: Presse
+  translate: Traduire
+  dark-reader-alternative: Shadeflip et Dark Reader
+  light-mode: Mode clair
+  dark-mode-chrome-firefox: Mode sombre dans Chrome et Firefox
+  dark-mode-for-one-website: Mode sombre pour un seul site
+  why-is-this-website-dark: Pourquoi ce site est-il sombre ?
+  is-dark-mode-extension-safe: Une extension est-elle sûre ?
+  accessibility: Accessibilité
+footer:
+  download: Télécharger l'extension
+  project: Projet
+  guides: Guides
+  source: Code source
+  credit: Un projet de <a href="https://x.com/theadriannoel" rel="nofollow noopener noreferrer">@theadriannoel</a>. © 2026 <a href="https://nxa.me" rel="noopener noreferrer">Adrian Noel</a>. Open source sous <a href="https://github.com/shadeflip/shadeflip/blob/main/LICENSE" rel="noopener noreferrer">licence BSD à 3 clauses</a>.
+  version: Extension {version}, mise à jour le {date}
+related: À lire aussi
+switch:
+  label: Réglage de cette page
+  light: Clair
+  dark: Sombre
+  'off': Désactivé

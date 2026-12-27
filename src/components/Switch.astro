@@ -1,0 +1,8 @@
+---
+// Light, Dark and Off for the page itself, at the bottom of the window
+import type { Ui } from '../lib/content';
+
+interface Props { ui: Ui }
+const { ui } = Astro.props;
+---
+<div id="switch" role="group" aria-label={ui.switch.label}>{(['light', 'dark', 'off'] as const).map(mode => <button data-set={mode} aria-pressed="false"><img src={`/img/${mode}.png`} alt="" width="38" height="38"><span>{ui.switch[mode]}</span></button>)}</div>

@@ -1,0 +1,16 @@
+---
+import Page from '../layouts/Page.astro';
+import { getUi } from '../lib/content';
+import { LANGUAGES, NAME } from '../lib/site';
+
+const language = LANGUAGES[0];
+const ui = await getUi(language);
+---
+<Page {language} {ui}>
+  <Fragment slot="head">
+    <meta name="robots" content="noindex">
+    <title>Not found · {NAME}</title>
+  </Fragment>
+  <h1>Page not found</h1>
+  <p class="lede">There's nothing at this address. Go to the <a href="/">Shadeflip home page</a>, or see <a href="/privacy.html">privacy</a> and <a href="/support.html">support</a>.</p>
+</Page>

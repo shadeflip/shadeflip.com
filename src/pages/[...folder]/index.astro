@@ -1,0 +1,164 @@
+---
+import Footer from '../../components/Footer.astro';
+import Head from '../../components/Head.astro';
+import Icons from '../../components/Icons.astro';
+import LanguageMenu from '../../components/LanguageMenu.astro';
+import Stores from '../../components/HomeStores.astro';
+import Switch from '../../components/Switch.astro';
+import Text from '../../components/Text.astro';
+import { getHome, getUi, type Ui } from '../../lib/content';
+import { homeSchema } from '../../lib/schema';
+import { CLASSIC, FOOTER, LANGUAGES, path, type Language } from '../../lib/site';
+
+export const getStaticPaths = () => LANGUAGES.map(language => ({
+  params: { folder: language === LANGUAGES[0] ? undefined : language.folder },
+  props: { language },
+}));
+
+const MODES = ['light', 'dark', 'off'] as const;
+const { language } = Astro.props as { language: Language };
+const ui = await getUi(language);
+const home = await getHome(language);
+const schema = homeSchema(language, ui, home.updated, home.questions.items);
+const words = JSON.stringify(home.words).replaceAll('<', '\\u003c');
+---
+<!doctype html>
+<html lang={language.tag} data-mode="light" data-tone="blue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<Head {language} {ui} title={home.metaTitle} description={home.description} type="website" {schema} />
+<Icons />
+<script is:inline>// Opens in light blue. Only Dark follows the visitor from page to page.
+try { const nav = performance.getEntriesByType('navigation')[0]?.type; if (sessionStorage.getItem('shade') === 'dark' && nav !== 'reload' && (nav === 'back_forward' || document.referrer.startsWith(location.origin + '/'))) document.documentElement.dataset.mode = 'dark'; } catch {}</script>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/home.css">
+<noscript><link rel="stylesheet" href="/no3d.css"></noscript>
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<header class="top home">
+  <a class="brand" href="#top"><img src="/img/crescent.png" alt="" width="34" height="34"><span class="word">Shadeflip</span></a>
+  <nav aria-label={ui.header.nav}>
+    <ol>{FOOTER.main.map(p => <li><a href={path(language, p)}>{ui.pages[p as keyof Ui['pages']]}</a></li>)}</ol>
+  </nav>
+  <div class="view" role="group" aria-label={ui.header.version}><a href={path(language)} aria-current="true">{ui.header.modern}</a><a href={path(language, CLASSIC.page)}>{ui.header.classic}</a></div>
+  <LanguageMenu {language} {ui} />
+  <a class="dl" href="#get">{ui.header.download}</a>
+</header>
+
+<nav id="marks" aria-label={home.scenes}></nav>
+<main id="top">
+<section class="shot hero" data-shot="hero">
+  <div class="copy">
+    <h1 set:html={home.hero.title} />
+    <p set:html={home.hero.text} />
+    <Stores {ui} />
+  </div>
+</section>
+
+<section class="shot right" id="hunt" data-shot="hunt">
+  <div class="copy">
+    <h2 set:html={home.hunt.title} />
+    <Text of={home.hunt.text} />
+    <ul id="hunt-list"></ul>
+  </div>
+  <p id="where" aria-live="polite"></p>
+</section>
+
+<section class="shot right" id="keys" data-shot="keys">
+  <div class="copy">
+    <h2 set:html={home.keys.title} />
+    <Text of={home.keys.text} />
+    <p class="mouse" set:html={home.keys.mouse} />
+    <p class="finger" set:html={home.keys.finger} />
+  </div>
+</section>
+
+<section class="shot right" id="sites" data-shot="sites">
+  <div class="copy">
+    <h2 set:html={home.sites.title} />
+    <Text of={home.sites.text} />
+    <ul id="list"></ul>
+    <p id="count" class="note" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="shot" id="photos" data-shot="photos">
+  <div class="copy">
+    <h2 set:html={home.photos.title} />
+    <Text of={home.photos.text} />
+  </div>
+  <ul id="tags" aria-hidden="true">{home.photos.tags.map(tag => <li>{tag}</li>)}</ul>
+</section>
+
+<section class="shot" id="button" data-shot="button">
+  <div class="copy">
+    <h2 set:html={home.button.title} />
+    <Text of={home.button.text} />
+    <ul id="modes">{MODES.map(mode => <li><button data-set={mode} aria-pressed={mode === 'light' ? 'true' : 'false'}><img src={`/img/${mode}.png`} alt="" width="38" height="38"><b>{ui.switch[mode]}</b><span>{home.button[mode]}</span></button></li>)}</ul>
+  </div>
+</section>
+
+<section class="shot" id="privacy" data-shot="privacy">
+  <div class="copy">
+    <h2 set:html={home.privacy.title} />
+    <Text of={home.privacy.text} />
+  </div>
+</section>
+
+<section class="band" id="how">
+  <h2>{home.how.title}</h2>
+  <div class="qa">
+    <div>
+      <ul>
+        {home.how.steps.map(step => <li set:html={step} />)}
+      </ul>
+    </div>
+    <div>
+      <h3>{home.how.darkenTitle}</h3>
+      <Text of={home.how.darkenText} />
+    </div>
+  </div>
+</section>
+
+<section class="band" id="questions">
+  <h2>{home.questions.title}</h2>
+  <div class="qa">
+    {home.questions.items.map(({ q, a }) => <div><h3>{q}</h3><p set:html={a} /></div>)}
+  </div>
+</section>
+
+<section class="shot end" id="get" data-shot="end">
+  <div class="copy">
+    <h2 set:html={home.get.title} />
+    <Text of={home.get.text} />
+    <Stores {ui} />
+  </div>
+</section>
+</main>
+<Footer {language} {ui} page="home" download={false} />
+
+<Switch {ui} />
+
+<button id="film" aria-label={home.film.watchLabel}><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8a1 1 0 0 0-1.5.86z"/></svg><span>{home.film.watch}</span></button>
+<div id="audio">
+  <label for="volume"><span>{home.film.volume}</span><input id="volume" type="range" min="0" max="100" step="1"></label>
+  <button id="sound" title={home.film.unmute}><svg viewBox="0 0 24 24" aria-hidden="true"><path class="body" d="M3.2 9.3v5.4c0 .5.4.8.8.8h3.3l4.6 3.9c.6.5 1.4.1 1.4-.6V5.2c0-.7-.8-1.1-1.4-.6L7.3 8.5H4c-.4 0-.8.3-.8.8z"/><path class="on" d="M16.4 9a4.2 4.2 0 0 1 0 6M18.9 6.4a8 8 0 0 1 0 11.2"/><path class="off" d="M16.8 9.6l4.8 4.8M21.6 9.6l-4.8 4.8"/></svg><span>{home.film.unmute}</span></button>
+</div>
+<div id="cinema" hidden>
+  <p id="caption" aria-hidden="true"></p><p id="line" aria-live="polite"></p><i id="big" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="pa" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/><path class="pl" d="M8 5v14l11-7z"/></svg></i>
+  <button id="hold"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/><path class="pl" d="M8 5v14l11-7z"/></svg><span>{home.film.pause}</span></button>
+  <button id="stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span>{home.film.close}</span></button>
+  <div id="track">
+    <button id="back" aria-label={home.film.back} title={home.film.back}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.6a8 8 0 1 1-7.6 5.5M12 1.6 8.8 4.6 12 7.6"/><text x="12" y="16">5</text></svg></button>
+    <button id="ahead" aria-label={home.film.ahead} title={home.film.ahead}><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="matrix(-1 0 0 1 24 0)"><path d="M12 4.6a8 8 0 1 1-7.6 5.5M12 1.6 8.8 4.6 12 7.6"/></g><text x="12" y="16">5</text></svg></button>
+    <input id="seek" type="range" min="0" max="36" step=".1" value="0" aria-label={home.film.position}><span id="clock">0:00 / 0:36</span>
+  </div>
+</div>
+<script is:inline type="application/json" id="words" set:html={words} />
+<script is:inline src="/keys.js"></script>
+<script is:inline type="module" src="/app.js"></script>
+<script is:inline src="/get.js"></script>
+</body>
+</html>

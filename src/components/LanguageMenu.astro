@@ -1,0 +1,13 @@
+---
+import type { Ui } from '../lib/content';
+import { LANGUAGES, path, type Language } from '../lib/site';
+
+interface Props { language: Language; ui: Ui; page?: string }
+const { language, ui, page } = Astro.props;
+---
+<details class="lang">
+  <summary><span class="lang-label">{ui.header.language}</span> <span class="lang-now" lang={language.tag}>{language.name}</span></summary>
+  <ul>
+    {LANGUAGES.map(l => <li><a href={path(l, page)} lang={l.tag} hreflang={l.tag} aria-current={l === language ? 'true' : undefined}>{l.name}</a></li>)}
+  </ul>
+</details>

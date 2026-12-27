@@ -1,0 +1,131 @@
+metaTitle: Shadeflip - Dunkelmodus und heller Modus für Firefox und Chrome
+description: Kostenlose Erweiterung für Dunkelmodus und hellen Modus in Chrome und Firefox. Jede Website mit einem Klick auf Dunkel, Hell oder Aus stellen. Nutzt zuerst das Design der Website.
+updated: 2026-12-27
+scenes: Szenen
+hero:
+  title: Hell oder dunkel, <br>direkt über <br>die Tastatur
+  text: Shadeflip ist eine kostenlose Browser-Erweiterung für Chrome und Firefox. Drück <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd>, und die Website, auf der du bist, wechselt. Oder klick auf die Schaltfläche und wähl Hell, Dunkel oder Aus. Deine anderen Websites bleiben, wie sie sind.
+hunt:
+  title: Wo ist der Schalter für den Dunkelmodus?
+  text:
+  - Viele Websites haben inzwischen einen, und bei allen ist er woanders.
+keys:
+  title: Stattdessen ein Tastenkürzel
+  text:
+  - Du musst nicht wissen, wo der Schalter ist. Drück <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd>, und die Website wechselt.
+  - Drück noch einmal für Aus, und die Website hat wieder ihre eigenen Farben.
+  mouse: Probier es hier aus. Klick auf die Tasten im Kreis oder drück <kbd class="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd> auf dieser Seite. Du kannst auch <a href="/de/shortcut.html">andere Tasten wählen</a>.
+  finger: Tipp auf die Tasten im Kreis, um es auszuprobieren. Das Tastenkürzel ist für Computer.
+sites:
+  title: Eine Website umschalten, nicht den Computer
+  text:
+  - Dein Computer ist auf dunkel gestellt, also sind es deine Websites auch. Dann scheint die Sonne auf den Bildschirm, oder eine Website sieht dunkel schlecht aus.
+  - Schalte diese Website auf hell. Die anderen bleiben dunkel, und deine Systemeinstellung bleibt, wie sie ist. Klick auf eine Website, um es zu testen.
+photos:
+  title: Das dunkle Design der Website kommt zuerst
+  text:
+  - Dark Reader färbt eine Seite mit eigener Technik um. Diese Erweiterung schaltet das dunkle Design ein, das die Website schon hat.
+  - Hat die Website keins, invertiert die Erweiterung die Farben und lässt Fotos und Videos, wie sie sind. Manche Markenfarben können etwas anders aussehen.
+  - Der Download ist etwa 160 KB groß. Bei Dark Reader sind es etwa 830 KB. <a href="/de/dark-reader-alternative.html">Beide vergleichen</a>.
+  tags:
+  - Hat ein eigenes dunkles Design
+  - Hat kein dunkles Design
+button:
+  title: Hell, dunkel oder aus
+  text:
+  - Klick auf die Schaltfläche in der Symbolleiste, und ein Menü geht auf. Zieh den Mond über die Sonne oder wähl Hell, Dunkel oder Aus. Das Symbol der Schaltfläche zeigt, in welchem Modus die Website ist.
+  light: Die Website ist hell
+  dark: Die Website ist dunkel
+  'off': Die Website behält ihre Farben
+privacy:
+  title: Kein Tracking
+  text:
+  - Du brauchst kein Konto. Die Erweiterung sammelt nichts über dich und kontaktiert nie einen Server oder eine Web-Domain.
+  - Die Liste der Websites, die du einstellst, bleibt in deinem Browser, und aus einem privaten Fenster wird nie etwas gespeichert.
+  - Der gesamte Code ist Open Source. Du kannst also auf unser <a href="https://github.com/shadeflip/shadeflip" rel="noopener noreferrer">GitHub</a> gehen und selbst nachsehen.
+how:
+  title: So funktioniert es
+  steps:
+  - Die Shadeflip-Schaltfläche sitzt in der Symbolleiste deines Browsers. Ein Klick öffnet das Menü, und du wählst Hell, Dunkel oder Aus für die Website, auf der du bist.
+  - Ohne Menü geht es mit <span class="alt-key"><kbd>Alt/Opt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></span>. Das schaltet die Website durch Hell, Dunkel und Aus. Das Symbol der Schaltfläche zeigt, was für die Website eingestellt ist.
+  - Hat die Website ein eigenes dunkles oder helles Design, schaltet Shadeflip auf dieses Design um. Es ändert die Farben nur dann selbst, wenn die Website kein eigenes Design hat.
+  - Bevor die Erweiterung etwas ändert, prüft sie die Seite. Wenn du dunkel gewählt hast und die Website schon dunkel ist, lässt sie die Seite, wie sie ist.
+  - Wenn du die meisten Websites dunkel haben willst, stell die globale Einstellung auf der Einstellungsseite auf Dunkel. Dann stellst du die wenigen Websites um, die hell besser aussehen.
+  darkenTitle: So macht Shadeflip eine Seite dunkel
+  darkenText:
+  - Viele Websites haben schon ein dunkles und ein helles Design. Dort schaltet Shadeflip die Website auf das Design, das du gewählt hast, und die Seite sieht so aus, wie ihre Designer sie gebaut haben.
+  - 'Auf einer Website mit nur einem Aussehen invertiert Shadeflip die Farben der Seite und invertiert dann Fotos und Videos ein zweites Mal, was ihnen ihre echten Farben zurückgibt. Das ist schnell und funktioniert auf fast jeder Website. Dafür können manche Farben, etwa das Blau oder Orange einer Marke, leicht anders ausfallen. Du kannst wählen, wie dunkel diese Seiten werden: Schwarz, Gedimmt oder Sanft.'
+  - Wenn du den Hell-Dunkel-Schalter der Website selbst benutzt, stellt Shadeflip diese Website auf Aus und lässt sie in Ruhe.
+questions:
+  title: Fragen
+  items:
+  - q: Kann ich den Dunkelmodus nur auf manchen Websites nutzen?
+    a: Ja. Stell die gewünschten Websites auf dunkel. Die anderen behalten ihre gewohnten Farben.
+  - q: Wie schalte ich den Dunkelmodus für eine einzelne Website aus?
+    a: Öffne die Website, klick auf die Shadeflip-Schaltfläche und wähl Aus. Das geht auch, wenn deine globale Einstellung Dunkel ist.
+  - q: Kann es eine dunkle Website hell machen?
+    a: Ja. Die Erweiterung nutzt das helle Design der Website oder invertiert die Seite, wenn es keins gibt.
+  - q: Funktioniert es in Edge, Brave und anderen Browsern?
+    a: Ja. Für Chrome, Edge, Brave und andere Chromium-Browser gibt es sie im Chrome Web Store, für Firefox bei Firefox Add-ons.
+  - q: Was ist der Unterschied zu Dark Reader?
+    a: Dark Reader macht Websites mit seiner eigenen Farb-Engine dunkel und hat viele Regler. Shadeflip nutzt das eigene Design der Website, wenn es eins gibt, und du stellst es Website für Website ein. <a href="/de/dark-reader-alternative.html">Zum ganzen Vergleich</a>.
+  - q: Ist das eine Nachtmodus-Erweiterung?
+    a: Ja. Nachtmodus und Dunkelmodus sind zwei Namen für eine dunkle Seite mit heller Schrift, und genau das gibt dir Shadeflip auf den Websites, die du auswählst. Es dimmt den Bildschirm nicht und macht die Farben abends nicht wärmer. Das erledigt das Nachtlicht deines Systems.
+  - q: Ist es kostenlos?
+    a: Ja. Der Code ist Open Source unter der BSD-3-Klausel-Lizenz. Es gibt keine Werbung und keine Bezahlversion.
+get:
+  title: Hol dir <span class="word">Shadeflip</span>
+  text:
+  - Kostenlos und Open Source.
+film:
+  watch: Film ansehen
+  watchLabel: Film ansehen, 36 Sekunden
+  volume: Lautstärke
+  unmute: Ton einschalten
+  pause: Pause
+  close: Film schließen
+  back: 5 Sekunden zurück
+  ahead: 5 Sekunden vor
+  position: Position im Film
+words:
+  light: Hell
+  dark: Dunkel
+  count: '{n} von {m} Websites sind dunkel.'
+  mute: Stummschalten
+  unmute: Ton einschalten
+  play: Abspielen
+  pause: Pause
+  where:
+  - Symbol in der Kopfzeile
+  - Einstellungen, Design
+  - Auswahl im Menü
+  - Symbole in der Fußzeile
+  - Hinter deinem Bild
+  - Knopf am Rand
+  - Kein Schalter
+  clicks:
+  - 1 Klick
+  - 4 Klicks
+  - 2 Klicks
+  - scrollen, 1 Klick
+  - 3 Klicks
+  - 2 Klicks
+  - keine Wahl
+  caps:
+  - Dunkel oder hell?
+  - Viele Websites haben beides
+  - Aber du musst den Schalter suchen
+  - Schalte eine Website um. Der Rest bleibt, wie er ist
+  - Hell, dunkel oder aus
+  - Schalte über die Tastatur um
+  - Deine Fotos behalten ihre Farben
+  - Shadeflip|Kostenloser Dunkelmodus und heller Modus für Chrome und Firefox
+  tell:
+  - Der Mond in der Kopfzeile. 1 Klick.
+  - Einstellungen, dann Design, dann Dunkel. 4 Klicks.
+  - Eine Designauswahl im Menü. 2 Klicks.
+  - Bis zur Fußzeile scrollen. 1 Klick.
+  - Klick auf dein Bild, dann auf Design. 3 Klicks.
+  - Ein Knopf am Rand. 2 Klicks.
+  - Hier gibt es keinen Schalter.
+  start: Start

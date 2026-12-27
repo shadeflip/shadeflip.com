@@ -1,0 +1,5 @@
+---
+// Paragraphs that may contain HTML
+interface Props { of: string[] }
+---
+{Astro.props.of.map(text => <p set:html={text} />)}

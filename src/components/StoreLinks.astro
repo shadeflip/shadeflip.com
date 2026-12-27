@@ -1,0 +1,18 @@
+---
+// The two store buttons, small. The home page has its own, larger and always dark.
+import type { Ui } from '../lib/content';
+
+interface Props { ui: Ui }
+const { stores } = Astro.props.ui;
+---
+<p class="get">
+  <a href={stores.chrome} rel="noopener noreferrer">
+    <picture>
+      <source srcset="/chrome-web-store-dark.png" media="not all" data-dark>
+      <img src="/chrome-web-store.png" width="119" height="36" alt={stores.chromeAlt}>
+    </picture>
+  </a>
+  <a href={stores.firefox} rel="noopener noreferrer">
+    <img src="/firefox-addons.svg" width="103" height="36" alt={stores.firefoxAlt}>
+  </a>
+</p>
