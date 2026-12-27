@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "site/**"
+      - "**.html"
+      - "sitemap.xml"
       - ".github/workflows/indexnow.yml"
   workflow_dispatch:
 
@@ -14,7 +15,7 @@ permissions:
 jobs:
   # Tells Bing (and the other IndexNow search engines) which pages changed,
   # so they fetch them again without waiting for their next crawl. The key is
-  # public by design: site/<key>.txt proves the request comes from this site.
+  # public by design: <key>.txt proves the request comes from this site.
   # Cloudflare deploys the site itself, from the same push to main.
   indexnow:
     runs-on: ubuntu-latest
@@ -33,11 +34,11 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             # A manual run submits every page in the sitemap.
-            urls=$(grep -o '<loc>[^<]*' site/sitemap.xml | sed 's/<loc>//' || true)
+            urls=$(grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' || true)
           else
-            urls=$(git diff --name-only --diff-filter=AM HEAD^ HEAD -- site \
+            urls=$(git diff --name-only --diff-filter=AM HEAD^ HEAD \
               | grep '\.html$' | grep -vE '(404|text)\.html$' \
-              | sed -e 's#^site/#https://shadeflip.com/#' -e 's#index\.html$##' || true)
+              | sed -e 's#^#https://shadeflip.com/#' -e 's#index\.html$##' || true)
           fi
           if [ -z "$urls" ]; then echo "No pages changed, nothing to submit."; exit 0; fi
           echo "$urls"
